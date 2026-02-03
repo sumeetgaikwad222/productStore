@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="11" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-02T22:44:05 IST" name="Suite" finished-at="2026-02-02T22:45:37 IST" duration-ms="91853">
+    <groups>
+    </groups>
+    <test started-at="2026-02-02T22:44:05 IST" name="Test1" finished-at="2026-02-02T22:45:27 IST" duration-ms="82149">
+      <class name="test.Auth_run">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:test.Auth_run@6d025197]" started-at="2026-02-02T22:44:12 IST" name="setup" finished-at="2026-02-02T22:44:14 IST" duration-ms="2207" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="performtest()[pri:0, instance:test.Auth_run@6d025197]" started-at="2026-02-02T22:44:14 IST" name="performtest" finished-at="2026-02-02T22:44:27 IST" duration-ms="13013" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- performtest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:test.Auth_run@6d025197]" started-at="2026-02-02T22:44:27 IST" name="teardown" finished-at="2026-02-02T22:44:28 IST" duration-ms="411" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- test.Auth_run -->
+      <class name="test.Laptoppage_run">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:test.Laptoppage_run@3fc9504b]" started-at="2026-02-02T22:44:05 IST" name="setup" finished-at="2026-02-02T22:44:09 IST" duration-ms="3594" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="perform()[pri:0, instance:test.Laptoppage_run@3fc9504b]" started-at="2026-02-02T22:44:09 IST" name="perform" finished-at="2026-02-02T22:44:12 IST" duration-ms="2715" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- perform -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:test.Laptoppage_run@3fc9504b]" started-at="2026-02-02T22:44:12 IST" name="teardown" finished-at="2026-02-02T22:44:12 IST" duration-ms="286" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- test.Laptoppage_run -->
+      <class name="test.SliderScreenshots">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:test.SliderScreenshots@740d2e78]" started-at="2026-02-02T22:45:24 IST" name="setup" finished-at="2026-02-02T22:45:27 IST" duration-ms="2699" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="perform()[pri:0, instance:test.SliderScreenshots@740d2e78]" started-at="2026-02-02T22:45:27 IST" name="perform" finished-at="2026-02-02T22:45:27 IST" duration-ms="267" status="FAIL">
+          <exception class="java.nio.file.FileAlreadyExistsException">
+            <message>
+              <![CDATA[.\src\test\resources\first.png]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.nio.file.FileAlreadyExistsException: .\src\test\resources\first.png
+at java.base/sun.nio.fs.WindowsFileCopy.copy(WindowsFileCopy.java:133)
+at java.base/sun.nio.fs.WindowsFileSystemProvider.copy(WindowsFileSystemProvider.java:282)
+at java.base/java.nio.file.Files.copy(Files.java:1305)
+at pages.SliderImages.images(SliderImages.java:40)
+at test.SliderScreenshots.perform(SliderScreenshots.java:16)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.nio.file.FileAlreadyExistsException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- perform -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:test.SliderScreenshots@740d2e78]" started-at="2026-02-02T22:45:27 IST" name="teardown" finished-at="2026-02-02T22:45:27 IST" duration-ms="247" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- test.SliderScreenshots -->
+      <class name="test.Login_run">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:test.Login_run@b7c4869]" started-at="2026-02-02T22:44:41 IST" name="setup" finished-at="2026-02-02T22:44:44 IST" duration-ms="2914" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="peforme()[pri:0, instance:test.Login_run@b7c4869]" started-at="2026-02-02T22:44:44 IST" name="peforme" finished-at="2026-02-02T22:45:24 IST" duration-ms="40022" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- peforme -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:test.Login_run@b7c4869]" started-at="2026-02-02T22:45:24 IST" name="teardown" finished-at="2026-02-02T22:45:24 IST" duration-ms="318" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- test.Login_run -->
+      <class name="test.LandingPage_run">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:test.LandingPage_run@7e4204e2]" started-at="2026-02-02T22:44:37 IST" name="setup" finished-at="2026-02-02T22:44:39 IST" duration-ms="1825" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="perform()[pri:0, instance:test.LandingPage_run@7e4204e2]" started-at="2026-02-02T22:44:39 IST" name="perform" finished-at="2026-02-02T22:44:41 IST" duration-ms="1879" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- perform -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:test.LandingPage_run@7e4204e2]" started-at="2026-02-02T22:44:41 IST" name="teardown" finished-at="2026-02-02T22:44:41 IST" duration-ms="251" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- test.LandingPage_run -->
+      <class name="test.Contactus_run">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:test.Contactus_run@27d4a09]" started-at="2026-02-02T22:44:28 IST" name="setup" finished-at="2026-02-02T22:44:30 IST" duration-ms="2047" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="perform()[pri:0, instance:test.Contactus_run@27d4a09]" started-at="2026-02-02T22:44:30 IST" name="perform" finished-at="2026-02-02T22:44:37 IST" duration-ms="6913" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- perform -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:test.Contactus_run@27d4a09]" started-at="2026-02-02T22:44:37 IST" name="teardown" finished-at="2026-02-02T22:44:37 IST" duration-ms="293" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- test.Contactus_run -->
+    </test> <!-- Test1 -->
+    <test started-at="2026-02-02T22:44:05 IST" name="Test" finished-at="2026-02-02T22:45:37 IST" duration-ms="91853">
+      <class name="test.Auth_run">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:test.Auth_run@4c1f22f3]" started-at="2026-02-02T22:44:12 IST" name="setup" finished-at="2026-02-02T22:44:14 IST" duration-ms="2001" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="performtest()[pri:0, instance:test.Auth_run@4c1f22f3]" started-at="2026-02-02T22:44:14 IST" name="performtest" finished-at="2026-02-02T22:44:28 IST" duration-ms="13565" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- performtest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:test.Auth_run@4c1f22f3]" started-at="2026-02-02T22:44:28 IST" name="teardown" finished-at="2026-02-02T22:44:28 IST" duration-ms="253" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- test.Auth_run -->
+      <class name="test.Laptoppage_run">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:test.Laptoppage_run@3fed2870]" started-at="2026-02-02T22:44:05 IST" name="setup" finished-at="2026-02-02T22:44:10 IST" duration-ms="4822" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="perform()[pri:0, instance:test.Laptoppage_run@3fed2870]" started-at="2026-02-02T22:44:10 IST" name="perform" finished-at="2026-02-02T22:44:12 IST" duration-ms="1652" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- perform -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:test.Laptoppage_run@3fed2870]" started-at="2026-02-02T22:44:12 IST" name="teardown" finished-at="2026-02-02T22:44:12 IST" duration-ms="255" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- test.Laptoppage_run -->
+      <class name="test.SliderScreenshots">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:test.SliderScreenshots@4f5991f6]" started-at="2026-02-02T22:45:24 IST" name="setup" finished-at="2026-02-02T22:45:25 IST" duration-ms="1248" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="perform()[pri:0, instance:test.SliderScreenshots@4f5991f6]" started-at="2026-02-02T22:45:25 IST" name="perform" finished-at="2026-02-02T22:45:37 IST" duration-ms="11828" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- perform -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:test.SliderScreenshots@4f5991f6]" started-at="2026-02-02T22:45:37 IST" name="teardown" finished-at="2026-02-02T22:45:37 IST" duration-ms="176" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- test.SliderScreenshots -->
+      <class name="test.Login_run">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:test.Login_run@7ae42ce3]" started-at="2026-02-02T22:44:43 IST" name="setup" finished-at="2026-02-02T22:44:45 IST" duration-ms="2000" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="peforme()[pri:0, instance:test.Login_run@7ae42ce3]" started-at="2026-02-02T22:44:45 IST" name="peforme" finished-at="2026-02-02T22:45:24 IST" duration-ms="38801" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- peforme -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:test.Login_run@7ae42ce3]" started-at="2026-02-02T22:45:24 IST" name="teardown" finished-at="2026-02-02T22:45:24 IST" duration-ms="311" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- test.Login_run -->
+      <class name="test.LandingPage_run">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:test.LandingPage_run@5a755cc1]" started-at="2026-02-02T22:44:38 IST" name="setup" finished-at="2026-02-02T22:44:41 IST" duration-ms="2998" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="perform()[pri:0, instance:test.LandingPage_run@5a755cc1]" started-at="2026-02-02T22:44:41 IST" name="perform" finished-at="2026-02-02T22:44:43 IST" duration-ms="1091" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- perform -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:test.LandingPage_run@5a755cc1]" started-at="2026-02-02T22:44:43 IST" name="teardown" finished-at="2026-02-02T22:44:43 IST" duration-ms="219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- test.LandingPage_run -->
+      <class name="test.Contactus_run">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:test.Contactus_run@598bd2ba]" started-at="2026-02-02T22:44:28 IST" name="setup" finished-at="2026-02-02T22:44:32 IST" duration-ms="3734" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="perform()[pri:0, instance:test.Contactus_run@598bd2ba]" started-at="2026-02-02T22:44:32 IST" name="perform" finished-at="2026-02-02T22:44:38 IST" duration-ms="6572" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- perform -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:test.Contactus_run@598bd2ba]" started-at="2026-02-02T22:44:38 IST" name="teardown" finished-at="2026-02-02T22:44:38 IST" duration-ms="234" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- test.Contactus_run -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
